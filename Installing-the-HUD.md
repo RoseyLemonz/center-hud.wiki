@@ -1,10 +1,10 @@
-# Installation
-## **1: To install the HUD, first download it from one of the links below**
+# Installing the HUD
+## **1: Download it from one of the links below**
 - [Stable](https://github.com/Eerorri/center-hud/releases)
 - [Experimental (Windows)](https://github.com/Eerorri/center-hud/archive/refs/heads/main.zip)
 - [Experimental (Linux)](https://github.com/Eerorri/center-hud/archive/refs/heads/linux.zip)
 
-## **2: Then open Steam and right click on TF2 in the library sidebar and go to "_Manage > Browse local files_"**
+## **2: Open Steam and right click on TF2 in the library sidebar and go to "_Manage > Browse local files_"**
 ![image](https://github.com/Eerorri/center-hud/assets/97610612/c97cbc26-3e36-4cd7-b10a-cf53d8fe91be)
 ### **The directory that opens should look something like this**
 **Linux (Dolphin File Manager)**
