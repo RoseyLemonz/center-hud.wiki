@@ -5,6 +5,7 @@
 
 ## **2: Open Steam and right click on TF2 in the library sidebar and go to "_Manage > Browse local files_"**
 ![image](https://github.com/Eerorri/center-hud/assets/97610612/c97cbc26-3e36-4cd7-b10a-cf53d8fe91be)
+
 **The directory that opens should look something like this**
 
 **Linux (Dolphin File Manager)**
@@ -13,7 +14,9 @@
 
 ## **3: Navigate to "_tf > custom_" and extract the contents of the zip you downloaded there** 
 **If the custom folder doesn't exist, then you can create it**
-### **Opening the HUD folder should show these files and folders**
+
+**Opening the HUD folder should show these files and folders**
+
 **Linux (Dolphin File Manager)**
 
 ![image](https://github.com/Eerorri/center-hud/assets/97610612/134d1efb-ef0d-42e8-936a-c09683227950)
