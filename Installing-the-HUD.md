@@ -1,4 +1,3 @@
-# Installing the HUD
 ## **1: Download it from one of the links below**
 - [Stable](https://github.com/Eerorri/center-hud/releases)
 - [Experimental (Windows)](https://github.com/Eerorri/center-hud/archive/refs/heads/main.zip)
