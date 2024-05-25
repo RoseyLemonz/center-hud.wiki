@@ -5,7 +5,8 @@
 
 ## **2: Open Steam and right click on TF2 in the library sidebar and go to "_Manage > Browse local files_"**
 ![image](https://github.com/Eerorri/center-hud/assets/97610612/c97cbc26-3e36-4cd7-b10a-cf53d8fe91be)
-### **The directory that opens should look something like this**
+**The directory that opens should look something like this**
+
 **Linux (Dolphin File Manager)**
 
 ![image](https://github.com/Eerorri/center-hud/assets/97610612/ca14c968-ee87-40ef-a0c8-6e80f965bc1c)
