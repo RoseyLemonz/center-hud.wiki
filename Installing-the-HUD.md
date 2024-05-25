@@ -22,7 +22,7 @@
 ![image](https://github.com/Eerorri/center-hud/assets/97610612/134d1efb-ef0d-42e8-936a-c09683227950)
 
 ##
-### **The HUD should now be installed!**
+**The HUD should now be installed!**
 
 
 
