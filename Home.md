@@ -1,6 +1,6 @@
 ![centerhud3wiki](https://github.com/Eerorri/center-hud/assets/97610612/dc95fa6a-b0b8-41ac-904e-55601851b3ee)
 ## Getting Started
-Welcome to the Center HUD wiki! Keep in mind that it's still under construction.
+Welcome to the Center HUD wiki!
 
 If you need help installing the HUD, [look here!](https://github.com/Eerorri/center-hud/wiki/Installing-The-HUD)
 
