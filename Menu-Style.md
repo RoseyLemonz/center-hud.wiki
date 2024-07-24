@@ -1,5 +1,5 @@
 ## Menu Style
-Change the look of the menu
+Change the look of the menu. Needs a game restart to apply
 ### Default
 ![menu_def](https://github.com/user-attachments/assets/3757b0f4-3363-42e7-9adf-79bddef69ee2)
 ### Old Version
