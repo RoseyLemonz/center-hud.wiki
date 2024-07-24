@@ -2,7 +2,9 @@
 ## Getting Started
 Welcome to the Center HUD wiki! Keep in mind that it's still under construction.
 
-Click on the links in the right sidebar to get to other sections of the wiki.
+If you need help installing the HUD, [look here!](https://github.com/Eerorri/center-hud/wiki/Installing-The-HUD)
+
+Or click the links in the right sidebar to get to other sections of the wiki.
 ## Contact
 * Discord: eerorri
 * [Twitter](https://x.com/Eerorri_)
