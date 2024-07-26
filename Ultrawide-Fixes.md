@@ -1,4 +1,4 @@
-## Ultrawide Fixes
+## Ultrawide Mode
 Adjusts some of the menus to accommodate ultrawide resolutions
 ### On
 ![ultrawideon](https://github.com/user-attachments/assets/379c6bb1-bc0c-4bfa-b97b-0b8ef334bd03)
