@@ -1,5 +1,5 @@
 
-## Center HUD
+# Center HUD
 - [Home](https://github.com/Rorriis/center-hud/wiki)
 - [Installing The HUD](https://github.com/Rorriis/center-hud/wiki/Installing-The-HUD)
 - [Translating](https://github.com/Rorriis/center-hud/wiki/Translating)
