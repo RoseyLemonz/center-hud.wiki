@@ -21,5 +21,5 @@
 - [Translating](https://github.com/Rorriis/center-hud/wiki/Translating)
 - [GameBanana](https://gamebanana.com/mods/485626)
 - [comfig huds](https://comfig.app/huds/page/center-hud/)
-
+- [TF2 HUDS](https://tf2huds.dev/hud/Center-Hud)
 
