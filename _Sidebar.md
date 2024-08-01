@@ -1,8 +1,10 @@
+
+
+
 # Center HUD
 - [Home](https://github.com/Rorriis/center-hud/wiki)
 - [Installing The HUD](https://github.com/Rorriis/center-hud/wiki/Installing-The-HUD)
-- [Translating](https://github.com/Rorriis/center-hud/wiki/Translating)
-## Customizations
+## Customization
 - [Floating Damage Font](https://github.com/Rorriis/center-hud/wiki/Floating-Damage-Font)
 - [Last Damage Done Font](https://github.com/Rorriis/center-hud/wiki/Last-Damage-Done-Font)
 - [Health Gain Font](https://github.com/Rorriis/center-hud/wiki/Health-Gain-Font)
@@ -18,3 +20,9 @@
 - [Minimal Über](https://github.com/Rorriis/center-hud/wiki/Minimal-%C3%9Cber)
 - [Target ID Style](https://github.com/Rorriis/center-hud/wiki/Target-ID-Style)
 - [Disguise Image](https://github.com/Rorriis/center-hud/wiki/Disguise-Image)
+## Other
+- [Translating](https://github.com/Rorriis/center-hud/wiki/Translating)
+- [GameBanana](https://gamebanana.com/mods/485626)
+- [comfig huds](https://comfig.app/huds/page/center-hud/)
+
+
