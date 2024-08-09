@@ -11,4 +11,5 @@ Also:
 * You can ignore lines starting with // these are comments that can be ignored
 * Capitalization doesn't really matter, since TF2 Build doesn't have small characters, but still try to keep the capitalization the same
 * Any changes done to the chat_ files need a game restart to take effect
+* Keep the shortcut keys, i.e (&Q) and (&E) 
 
