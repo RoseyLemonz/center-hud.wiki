@@ -9,5 +9,5 @@ Or click the links in the right sidebar to get to other sections of the wiki.
 Keep in mind that most of the screenshots were taken on Linux, so if you see inconsistencies (particularly in the fonts) its probably a Linux thing
 ## Contact
 * Discord: rorriis
-* [Twitter](https://x.com/Rorriis_)
+* [Bsky](https://bsky.app/profile/rorrii.bsky.social)
 * [Steam Profile](https://steamcommunity.com/id/Rorrii_/)
