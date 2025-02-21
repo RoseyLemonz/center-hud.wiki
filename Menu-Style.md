@@ -1,17 +1,17 @@
 ## Menu Style
 Change the look of the menu. Needs a game restart to apply
 ### Default
-![menu_def](https://github.com/user-attachments/assets/cba896c0-9a38-4363-b72c-fd0444ac4ae9)
+![m1](https://github.com/user-attachments/assets/85b09e24-0e78-4fa5-9605-07180dbf75d7)
 ### Old Version
-![menu_old](https://github.com/user-attachments/assets/d15639ca-8474-4faa-9d9a-c130f80eb75f)
+![m2](https://github.com/user-attachments/assets/f4756af1-d521-42a9-8806-0ba60f0f499a)
 ### Alternative Version
-![menu_alt](https://github.com/user-attachments/assets/320714e4-c992-440f-9d3a-61d9d9e2f63b)
+![m3](https://github.com/user-attachments/assets/6f6eb93c-1c93-44ab-ac4d-54adf46d4d6f)
 ### Centered Default
-![menu_center_def](https://github.com/user-attachments/assets/6e72754b-b4b2-4e18-aec8-2550e0538286)
+![m4](https://github.com/user-attachments/assets/766e9131-e738-4609-bb78-dd1121c6b9ea)
 ### Centered Old Version
-![menu_center_old](https://github.com/user-attachments/assets/4e3a5549-d448-4c50-9ee8-487cf2b952b2)
+![m5](https://github.com/user-attachments/assets/93fc6f26-2610-4414-9959-723351214895)
 ### Centered Alt Version
-![menu_center_alt](https://github.com/user-attachments/assets/6a92dedb-244a-4c51-8d7d-b7bbd09cdfa0)
+![m6](https://github.com/user-attachments/assets/726a5a2a-e80b-4f7f-a73e-0f1ffa46a6bd)
 ## Button Icons
 Choose between custom or default icons for the button icons. Some buttons have no default icon
 ### TF2 Default
