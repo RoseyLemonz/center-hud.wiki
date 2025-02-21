@@ -1,8 +1,8 @@
-For a list of languages that are / aren't done, go to [this issue](https://github.com/Rorriis/center-hud/issues/3)
+For a list of languages that are / aren't done, go to [this issue](https://github.com/RoseyLemonz/center-hud/issues/3)
 
-All you need to translate the HUD is to find the language file in the [Center HUD resource folder](https://github.com/Rorriis/center-hud/tree/main/resource) and find the appropriate language file and translate it
+All you need to translate the HUD is to find the language file in the [Center HUD resource folder](https://github.com/RoseyLemonz/center-hud/tree/main/resource) and find the appropriate language file and translate it
 
-I recommend forking the repo and making a pull request, but you can also contact me on Discord (rorriis) or [Twitter](https://x.com/Rorriis_) with the translations if you don't know how to use git.
+I recommend forking the repo and making a pull request, but you can also contact me on Discord (roseylemonz) or [BlueSky](https://bsky.app/profile/roseylemonz.bsky.social) with the translations if you don't know how to use git.
 
 Also:
 
