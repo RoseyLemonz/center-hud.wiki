@@ -3,7 +3,7 @@ Simple guide to installing the HUD
 ## Step 1
 Download it from one of the links below
 - [Stable](https://github.com/RoseyLemonz/center-hud/releases)
-- [Bleeding Edge](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/main.zip)
+- [Bleeding Edge](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/dev.zip)
 - [Bleeding Edge (Lite)](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/lite.zip)
 - [Bleeding Edge (TF2C)](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/tf2c.zip)
 ## Step 2
