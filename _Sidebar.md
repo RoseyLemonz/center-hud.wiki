@@ -17,6 +17,7 @@
 - [Minimal Über](https://github.com/Rorriis/center-hud/wiki/Minimal-%C3%9Cber)
 - [Target ID Style](https://github.com/Rorriis/center-hud/wiki/Target-ID-Style)
 - [Disguise Image](https://github.com/Rorriis/center-hud/wiki/Disguise-Image)
+- [Streamer Mode](https://github.com/RoseyLemonz/center-hud/wiki/Streamer-Mode)
 ## Other
 - [Translating](https://github.com/Rorriis/center-hud/wiki/Translating)
 - [GameBanana](https://gamebanana.com/mods/485626)
