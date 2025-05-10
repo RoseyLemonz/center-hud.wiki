@@ -1,6 +1,7 @@
 # Center HUD
 - [Home](https://github.com/Rorriis/center-hud/wiki)
 - [Installing The HUD](https://github.com/Rorriis/center-hud/wiki/Installing-The-HUD)
+- [Translating](https://github.com/Rorriis/center-hud/wiki/Translating)
 ## Customization
 - [Floating Damage Font](https://github.com/Rorriis/center-hud/wiki/Floating-Damage-Font)
 - [Last Damage Done Font](https://github.com/Rorriis/center-hud/wiki/Last-Damage-Done-Font)
@@ -19,7 +20,6 @@
 - [Disguise Image](https://github.com/Rorriis/center-hud/wiki/Disguise-Image)
 - [Streamer Mode](https://github.com/RoseyLemonz/center-hud/wiki/Streamer-Mode)
 ## Other
-- [Translating](https://github.com/Rorriis/center-hud/wiki/Translating)
 - [GameBanana](https://gamebanana.com/mods/485626)
 - [comfig huds](https://comfig.app/huds/page/center-hud/)
 - [TF2 HUDS](https://tf2huds.dev/hud/Center-Hud)
