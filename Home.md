@@ -10,5 +10,5 @@ Keep in mind that most of the screenshots were taken on Linux, so if you see inc
 ## Contact
 * Discord: roseylemonz
 * [Discord Server](https://discord.gg/p5JV3k5CfE)
-* [Bsky](https://bsky.app/profile/roseylemonz.bsky.social)
+* [Bsky](https://bsky.app/profile/narumitsu.gay)
 * [Steam Profile](https://steamcommunity.com/id/RoseyLemonz/)
