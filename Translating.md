@@ -8,8 +8,8 @@ Also:
 
 * Keep the character encoding as UTF-16 (specifically UTF-16 LE BOM, since thats what the other files are)
 * Cross reference with the TF2 language files (should be in tf > resource)
-* You can ignore lines starting with // these are comments that can be ignored
-* Capitalization doesn't really matter, since TF2 Build doesn't have small characters, but still try to keep the capitalization the same
+* You can ignore lines starting with // these are just comments
+* Capitalization doesn't really matter, since TF2 Build doesn't have small characters, but still try to keep the capitalization consistent
 * Any changes done to the chat_ files need a game restart to take effect
 * Keep the shortcut keys, i.e (&Q) and (&E) 
 
