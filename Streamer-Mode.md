@@ -1,5 +1,5 @@
 # Chat History
-Whether to show history of chat without opening the chat
+Whether to show history of game chat or not
 # User Info
 All info that can be tracked to a user gets blocked
 # User decals
