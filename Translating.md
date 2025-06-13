@@ -6,7 +6,7 @@ I recommend forking the repo and making a pull request, but you can also contact
 
 Also:
 
-* Keep the character encoding as UTF-16 (specifically UTF-16 LE, since thats what the other files are)
+* Keep the character encoding as UTF-16 (UTF-8 seems to break text on Linux, sometimes (?))
 * Cross reference with the TF2 language files (should be in tf > resource)
 * You can ignore lines starting with // these are just comments
 * Capitalization doesn't really matter, since TF2 Build doesn't have small characters, but still try to keep the capitalization consistent
