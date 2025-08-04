@@ -7,7 +7,6 @@ Download it from one of the links below
 - [Bleeding Edge (Lite)](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/lite.zip)
 - [Bleeding Edge (TF2C)](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/tf2c.zip)
 ## Step 2
-### If you're installing for TF2C, skip to Step 2.1
 Open Steam and right click on TF2 in the library sidebar and go to "_Manage > Browse local files_"
 
 ![image](https://github.com/RoseyLemonz/center-hud/assets/97610612/c97cbc26-3e36-4cd7-b10a-cf53d8fe91be)
@@ -18,14 +17,8 @@ The directory that opens should look something like this
 
 ![image](https://github.com/user-attachments/assets/2b693656-f1a6-40c1-958e-b5c7921fb5b3)
 
-## Step 2.1 (TF2C Only)
-You're gonna need to navigate to the games installation folder in your Steam installation, which should be
-### Windows
-"C:Program Files\Steam\steamapps\sourcemods\tf2classic"
-### Linux
-"/home/user/.local/share/Steam/steamapps/sourcemods/tf2classic"
 ## Step 3
-Navigate to "_tf > custom_" (or just "_custom_" for TF2C) and extract the contents of the zip you downloaded there
+Navigate to "_tf > custom_" and extract the contents of the zip you downloaded there
 
 If the custom folder doesn't exist, then you can create it
 
