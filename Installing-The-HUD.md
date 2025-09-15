@@ -3,9 +3,9 @@ Simple guide to installing the HUD
 ## Step 1
 Download it from one of the links below
 - [Stable](https://github.com/RoseyLemonz/center-hud/releases)
-- [Bleeding Edge](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/dev.zip)
+- [Bleeding Edge](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/main.zip)
 - [Bleeding Edge (Lite)](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/lite.zip)
-- [Bleeding Edge (TF2C)](https://github.com/RoseyLemonz/center-hud/archive/refs/heads/tf2c.zip)
+- [Bleeding Edge (TF2C)](https://github.com/RoseyLemonz/center-hud-tf2c/archive/refs/heads/main.zip)
 ## Step 2
 Open Steam and right click on TF2 in the library sidebar and go to "_Manage > Browse local files_"
 
