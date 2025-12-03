@@ -23,4 +23,4 @@
 - [GoopSwagger - Helped with the meter BGs](https://gamebanana.com/members/1672887)
 - [Firebert_ - Made the original Centered Vanilla HUD](https://gamebanana.com/members/1767717)
 
-*If you're missing somewhere from these list, please contact me on Discord (roseylemonz)!*
+*If you're missing somewhere from these lists, please contact me on Discord (roseylemonz)!*
