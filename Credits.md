@@ -1,6 +1,3 @@
-
-*If you're missing somewhere from these list, please contact me on Discord (roseylemonz)!*
-
 ## Credits
 - [Community HUD Fixes - Based On](https://github.com/CriticalFlaw/TF2HUD.Fixes)
 - [pinskiHUD - Store Menus (and other things)](https://gamebanana.com/mods/611219)
@@ -25,3 +22,5 @@
 ## Special Thanks
 - [GoopSwagger - Helped with the meter BGs](https://gamebanana.com/members/1672887)
 - [Firebert_ - Made the original Centered Vanilla HUD](https://gamebanana.com/members/1767717)
+#
+*If you're missing somewhere from these list, please contact me on Discord (roseylemonz)!*
