@@ -1,8 +1,8 @@
-![centerhud3wiki](https://github.com/RoseyLemonz/center-hud/assets/97610612/dc95fa6a-b0b8-41ac-904e-55601851b3ee)
+![centerhud3wiki](../docs/image/banner.webp)
 ## Getting Started
 Welcome to the Center HUD wiki!
 
-If you need help installing the HUD, [look here!](https://github.com/RoseyLemonz/center-hud/wiki/Installing-The-HUD)
+If you need help installing the HUD, [look here!](Installing-The-HUD)
 
 Or click the links in the right sidebar to get to other sections of the wiki.
 

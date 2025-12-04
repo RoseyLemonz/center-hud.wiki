@@ -1,5 +1,5 @@
-# Center HUD
-- [Home](/RoseyLemonz/center-hud/wiki)
+## Center HUD
+- [Home](.)
 - [Installing The HUD](Installing-The-HUD)
 - [Translating](Translating)
 - [Screenshots](Screenshots)
