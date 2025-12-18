@@ -1,11 +1,11 @@
 ## Credits
-- [Community HUD Fixes - Based On](https://github.com/CriticalFlaw/TF2HUD.Fixes)
-- [pinskiHUD - Store Menus (and other things)](https://gamebanana.com/mods/611219)
-- [m0rehud - Customization Menu ](https://github.com/Hypnootize/m0rehud)
-- [TF2 Extended Fonts - Fonts ](https://github.com/jakadak/TF2-extended-fonts)
-- [TF2-HUD-Icons - New Icons](https://github.com/Hypnootize/TF2-HUD-Icons)
-- [Repositioned HUD Playermodel - HUD Character Model](https://gamebananacom/mods/584943)
-- [Music Buttons - Music Player Script](https://gamebanana.com/mods/576607)
+- [Community HUD Fixes](https://github.com/CriticalFlaw/TF2HUD.Fixes)
+- [pinskiHUD](https://gamebanana.com/mods/611219)
+- [m0rehud](https://github.com/Hypnootize/m0rehud)
+- [TF2 Extended Fonts](https://github.com/jakadak/TF2-extended-fonts)
+- [TF2-HUD-Icons](https://github.com/Hypnootize/TF2-HUD-Icons)
+- [Repositioned HUD Playermodel](https://gamebananacom/mods/584943)
+- [Music Buttons](https://gamebanana.com/mods/576607)
 
 ## Translators
 - [Romanian - Naomi](https://prettyto.foo/)
