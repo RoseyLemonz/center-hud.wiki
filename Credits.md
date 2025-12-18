@@ -8,20 +8,20 @@
 - [Music Buttons - Music Player Script](https://gamebanana.com/mods/576607)
 
 ## Translators
-- [Romanian - prettytofugirl](https://prettyto.foo/)
-- [Russian - realFunnyScout](https://github.com/realFunnyScout)
+- [Romanian - Naomi](https://prettyto.foo/)
+- [Russian - Aleksey E. Streletskiy](https://github.com/realFunnyScout)
 - [Spanish - Ashe_tf](https://gamebanana.com/members/1932153)
-- [Turkish - grous0](https://github.com/grous0)
+- [Turkish - Grous](https://github.com/grous0)
 - [French - chilly](https://steamcommunity.com/profiles/76561199122950001/)
-- [Norwegian - HardingFele2212](https://github.com/Hardingfele2212)
+- [Norwegian - Alesta](https://github.com/Hardingfele2212)
 - [Polish - UnFunny](https://steamcommunity.com/id/SpecializedUnFunny)
 - [Portuguese (Brazil) - Pyromaniax](https://github.com/Pyromaniax)
 - [Korean - Yellow-Devil](https://github.com/Yellow-Dev1l)
-- [Greek - LlamaGR1](https://github.com/LlamaGR1)
+- [Greek - sparkless](https://github.com/LlamaGR1)
  
 ## Special Thanks
 - [GoopSwagger - Helped with the meter BGs](https://gamebanana.com/members/1672887)
-- [Firebert_ - Made the original Centered Vanilla HUD](https://gamebanana.com/members/1767717)
+- [f0xface - Made the original Centered Vanilla HUD](https://gamebanana.com/members/1767717)
 - [cueki - HUD Normalizer Tool](https://github.com/cueki/hud-normalizer)
 
 *If you're missing somewhere from these lists, please contact me on Discord (roseylemonz)!*
